@@ -2,6 +2,10 @@ LOST AND FOUND ONLINE PHP
 
 A web-based Lost and Found Project built using PHP and MySQL Database.
 
+GitHub Repository
+
+https://github.com/sjdyeet/Lost-and-Found
+
 PROJECT OVERVIEW
 
 This is a comprehensive web-based Lost and Found management system built with PHP and MySQL. The application has been fully upgraded from older deprecated mysql_* functions to the modern mysqli_* with prepared statements for better security and full compatibility with PHP 8+.
@@ -48,7 +52,7 @@ LOGIN CREDENTIALS
 
 Admin Login Information
 
-You can access the admin panel at: http://localhost/LostFoundOnlinePHP-master/admin/
+You can access the admin panel at: https://student.heraldcollege.edu.np/~np03cs4a240265/admin/
 
 The admin login credentials are as follows:
 
@@ -63,8 +67,7 @@ Mobile: 9841017048
 
 Regular User Login Information
 
-You can access the user login at: http://localhost/LostFoundOnlinePHP-master/userlogin.php
-
+You can access the user login at: https://student.heraldcollege.edu.np/~np03cs4a240265/
 There are two sample user accounts for testing purposes:
 
 User 1
@@ -118,8 +121,8 @@ Step 5: Access the Application
 
 Once everything is set up, you can access the application through your web browser:
 
-Main Site: http://localhost/LostFoundOnlinePHP-master/
-Admin Panel: http://localhost/LostFoundOnlinePHP-master/admin/
+Main Site: https://student.heraldcollege.edu.np/~np03cs4a240265/
+Admin Panel: https://student.heraldcollege.edu.np/~np03cs4a240265/admin/
 
 APPLICATION FILE STRUCTURE
 
