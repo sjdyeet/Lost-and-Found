@@ -1,0 +1,137 @@
+.ch-item {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* Simplified circle design - visible colored circles with text */
+.ch-simple {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+/* Different colors for each circle */
+.color-1 {
+  background: #1abc9c; /* Turquoise - Found Something */
+}
+
+.color-2 {
+  background: #3498db; /* Blue - Lost Something */
+}
+
+.color-3 {
+  background: #9b59b6; /* Purple - Contact Us */
+}
+
+.color-4 {
+  background: #e74c3c; /* Red - Recent Lost And Found */
+}
+
+.color-5 {
+  background: #f39c12; /* Orange - Account Settings */
+}
+
+.ch-simple h3 {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ch-grid {
+  margin: 30px auto;
+  padding: 0 20px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.ch-grid:after,
+.ch-item:before {
+  content: "";
+  display: table;
+}
+
+.ch-grid:after {
+  clear: both;
+}
+
+.ch-grid li {
+  width: 180px;
+  height: 180px;
+  display: block;
+  flex-shrink: 0;
+}
+@media only screen and (max-width: 1366px) and (min-width: 1280px) {
+  .ch-grid {
+    gap: 20px;
+  }
+  .ch-item,
+  .ch-simple {
+    width: 160px;
+    height: 160px;
+  }
+  .ch-grid li {
+    width: 160px;
+    height: 160px;
+  }
+  .ch-simple h3 {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 640px) and (min-width: 480px) {
+  .ch-grid {
+    gap: 15px;
+  }
+  .ch-item,
+  .ch-simple {
+    width: 140px;
+    height: 140px;
+  }
+  .ch-grid li {
+    width: 140px;
+    height: 140px;
+  }
+  .ch-simple h3 {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+}
+@media only screen and (max-width: 320px) and (min-width: 240px) {
+  .ch-grid {
+    gap: 10px;
+    padding: 0 10px;
+  }
+  .ch-item,
+  .ch-simple {
+    width: 120px;
+    height: 120px;
+  }
+  .ch-grid li {
+    width: 120px;
+    height: 120px;
+  }
+  .ch-simple h3 {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+}
